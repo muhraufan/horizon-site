@@ -2,24 +2,25 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy · Horizon</title>
 <meta name="description" content="What Horizon knows about you, and what it doesn't. No account, no ads, no tracking.">
+<link rel="canonical" href="https://horizon.muhraufan.com/privacy.html">
+<meta name="theme-color" content="#08080f">
 <link rel="icon" href="assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="preload" href="fonts/jakarta-medium.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
-<body>
+<body class="page">
 <header class="bar">
-  <a class="brand" href="index.html"><img src="assets/icon.png" alt=""><span>Horizon</span></a>
-  <a class="pill dark small" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379">Get the app</a>
+  <a class="brand" href="index.html" aria-label="Horizon, home"><img src="assets/icon.png" alt="" width="26" height="26"><span>Horizon</span></a>
+  <span></span>
+  <a class="get" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379">Get the app</a>
 </header>
 
-<main class="column prose">
-  <p class="lede"><b>Privacy.</b> Horizon has no account, no ads and no analytics. It doesn't track you, and it doesn't sell or share anything about you. <b>This page says exactly what it does with your information,</b> in plain words.</p>
-  <p class="fine">Updated 13 November 2026. Horizon is made by Muhammad Raufan Yusup, an independent developer in Japan.</p>
+<main class="prose">
+  <p class="lede"><b>Privacy.</b> Horizon has no account and no ads, and the app has no analytics. It doesn’t track you or sell anything about you. <b>This page says exactly what it does with your information,</b> in plain words.</p>
+  <p class="fine">Updated 12 December 2026. Horizon is made by Muhammad Raufan Yusup, an independent developer in Japan.</p>
 
   <h2>The short version</h2>
   <ul>
@@ -27,18 +28,19 @@
     <li>Your settings stay on your iPhone.</li>
     <li>Two things go to Apple, and only to Apple: your location, to name your city and to get the weather. Neither is linked to you by Horizon.</li>
     <li>Nothing comes to me unless you send me feedback, and then only what the feedback page shows you.</li>
-    <li>If you give someone a year of Pro, Horizon's gift server keeps the purchase's transaction ID beside the code it gave you, and nothing about either of you.</li>
+    <li>If you join the Android waitlist on this website, Horizon’s server keeps your email address until the one email at launch is sent. Then the list is deleted.</li>
+    <li>If you give someone a year of Pro, Horizon’s gift server keeps the purchase’s transaction ID beside the code it gave you, and nothing about either of you.</li>
   </ul>
 
   <h2>Location</h2>
-  <p>With <b>Automatic</b> location on, Horizon uses your iPhone's location to work out prayer times and the Qibla. That happens on your iPhone. To show your city's name, Horizon asks Apple's location service, which receives your coordinates. Apple handles them under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+  <p>With <b>Automatic</b> location on, Horizon uses your iPhone’s location to work out prayer times and the Qibla. That happens on your iPhone. To show your city’s name, Horizon asks Apple’s location service, which receives your coordinates. Apple handles them under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
   <p>You can choose a city yourself instead. Then Horizon never asks for your location at all, and nothing about where you are leaves your iPhone except for the weather, below.</p>
 
   <h2>Weather</h2>
   <p>Horizon gets the forecast from <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>, so Apple receives the location of your chosen place when the weather is fetched. Horizon keeps the forecast on your iPhone for up to three days, so the sky works offline.</p>
 
-  <h2>What's stored on your iPhone</h2>
-  <p>Your settings (place, calculation method, offsets, reminders and units), the saved forecast, and a note of whether you have Horizon Pro. They're shared only with Horizon's own widgets, on the same iPhone. Deleting Horizon deletes them. If you back up your iPhone, they're part of that backup, as with any app.</p>
+  <h2>What’s stored on your iPhone</h2>
+  <p>Your settings (place, calculation method, offsets, reminders and units), the saved forecast, and a note of whether you have Horizon Pro. They’re shared only with Horizon’s own widgets, on the same iPhone. Deleting Horizon deletes them. If you back up your iPhone, they’re part of that backup, as with any app.</p>
 
   <h2>Reminders, widgets and the Live Activity</h2>
   <p>Reminders are scheduled on your iPhone. Widgets and the Live Activity are drawn on your iPhone from the same settings. None of them use a server.</p>
@@ -47,29 +49,39 @@
   <p>Horizon Pro is bought through the App Store. Apple handles the payment, and Horizon never sees your payment details. Horizon checks your purchase with Apple on your iPhone. Family Sharing works the same way.</p>
 
   <h2 id="gifts">If you give a year of Pro</h2>
-  <p>When you buy a gift, Horizon sends Apple's signed record of the purchase to Horizon's gift server at horizon.muhraufan.com, which runs on Cloudflare. The server checks Apple's signature and hands back one gift code from a batch made in App Store Connect, with a short link to it.</p>
-  <p>The server keeps only the purchase's transaction ID, the code and link it gave out, and when. That stops one purchase being used for two codes. It doesn't receive your name, the recipient's name, your message or your Apple Account. Those stay on your iPhone, on the card you send. Cloudflare handles the requests under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</p>
+  <p>When you buy a gift, Horizon sends Apple’s signed record of the purchase to Horizon’s gift server at horizon.muhraufan.com, which runs on Cloudflare. The server checks Apple’s signature and hands back one gift code from a batch made in App Store Connect, with a short link to it.</p>
+  <p>The server keeps only the purchase’s transaction ID, the code and link it gave out, and when. That stops one purchase being used for two codes. It doesn’t receive your name, the recipient’s name, your message or your Apple Account. Those stay on your iPhone, on the card you send. Cloudflare handles the requests under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>.</p>
   <p>Whoever redeems the code does it with Apple, in the App Store or in Horizon, so the server never learns who received it.</p>
 
   <h2>If you send feedback</h2>
-  <p>Horizon's feedback page sends your note only when you tap Send. It includes:</p>
+  <p>Horizon’s feedback page sends your note only when you tap Send. It includes:</p>
   <ul>
     <li>The kind of note you chose, and what you wrote.</li>
-    <li>For a time that's off, the prayers and minutes you set.</li>
+    <li>For a time that’s off, the prayers and minutes you set.</li>
     <li>A screenshot, only if you add one.</li>
     <li>Your email address, only if you type it in for a reply.</li>
-    <li>Horizon's version, your iOS version, your iPhone's model and the language Horizon is in.</li>
+    <li>Horizon’s version, your iOS version, your iPhone’s model and the language Horizon is in.</li>
     <li>Your place, calculation method, Asr rule and offsets, unless you switch that off on the page.</li>
   </ul>
-  <p>The note goes to a Google Sheet in my own Google account, through Google Apps Script, and Google handles it under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. A screenshot is kept in my Google Drive. Only I read them, and I use them only to understand the note and reply. Nothing is linked to an account, because there isn't one. To have a note deleted, write to me.</p>
-  <p>If you email me, I receive what you send and your email address, and use them only to read and reply. I don't add you to any list.</p>
-  <p>If you test Horizon through TestFlight, Apple may share crash reports and any feedback you choose to send with me, under <a href="https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html">TestFlight's terms</a>.</p>
+  <p>The note goes to a Google Sheet in my own Google account, through Google Apps Script, and Google handles it under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. A screenshot is kept in my Google Drive. Only I read them, and I use them only to understand the note and reply. Nothing is linked to an account, because there isn’t one. To have a note deleted, write to me.</p>
+  <p>If you email me, I receive what you send and your email address, and use them only to read and reply. I don’t add you to any list.</p>
+  <p>If you test Horizon through TestFlight, Apple may share crash reports and any feedback you choose to send with me, under <a href="https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html">TestFlight’s terms</a>.</p>
 
-  <h2 id="launch">If you ask for an email at launch</h2>
-  <p>The form on this website sends the email address you type, and your browser's language, only when you tap Email me at launch. It goes to the same Google Sheet as feedback, on its own tab. I use it only to send you one email when Horizon is on the App Store, then delete the list. It's never shared or added to any other list. To be taken off before then, write to me.</p>
+  <h2 id="launch">The email at the App Store launch</h2>
+  <p>Before Horizon was on the App Store, a form on this website collected email addresses for one launch email. They went to the same Google Sheet as feedback, on their own tab. That form is gone. To have your address deleted, write to me.</p>
 
   <h2 id="android">If you ask for an email when Horizon is on Android</h2>
-  <p>The Android form on this website sends the email address you type, and your browser&rsquo;s language, only when you tap Email me at launch. It goes to Horizon&rsquo;s server at horizon.muhraufan.com, which runs on Cloudflare, and is kept with the day you added it. I use it only to send you one email when Horizon is on Google Play, in your language where I can, then delete the list. It&rsquo;s never shared or added to any other list. Cloudflare handles the request under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&rsquo;s Privacy Policy</a>. To be taken off before then, write to me.</p>
+  <p>The Android form on this website sends the email address you type, and your browser’s language, only when you tap Email me at launch. It goes to Horizon’s server at horizon.muhraufan.com, which runs on Cloudflare. The server keeps:</p>
+  <ul>
+    <li>Your email address and your browser’s language.</li>
+    <li>The day you joined.</li>
+    <li>Your country, as Cloudflare reads it from your connection.</li>
+    <li>A short tag, only if the link that brought you to this website had one, such as <code>?ref=instagram</code>. It tells me which link people came from.</li>
+    <li>A random code for the unsubscribe link in the email.</li>
+  </ul>
+  <p>To stop someone filling the list from one place, the server also keeps a scrambled form of your connection’s IP address for a day. It’s never the address itself, and it isn’t kept with your email.</p>
+  <p>I use your address only to send you one email when Horizon is on Google Play, in your language where I can. Two companies handle it for me: <a href="https://resend.com/legal/privacy-policy">Resend</a>, to deliver that email, and Cloudflare, which runs the server, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>. Then I delete the list. No one else gets your address, and it isn’t added to any other list.</p>
+  <p>To be taken off before then, write to me. The launch email also has a link to leave the list.</p>
 
   <h2>This website</h2>
   <p>horizon.muhraufan.com counts visits with Cloudflare Web Analytics, so I can see how many people come and which pages they read. It uses no cookies, and it can’t tell who you are or follow you to other sites. Cloudflare handles it under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>. This is only the website: the app itself has no analytics.</p>
@@ -81,14 +93,21 @@
   <p>If this ever changes, this page will change first, with a new date at the top. Horizon will never start collecting anything without saying so here.</p>
 
   <h2>Contact</h2>
-  <p>Questions about privacy? Write to <a href="mailto:raufan35mm@gmail.com">raufan35mm@gmail.com</a>.</p>
+  <p>Questions about privacy? Write to <a href="mailto:hello@muhraufan.com">hello@muhraufan.com</a>.</p>
 </main>
 
-<footer class="column foot">
+<footer class="foot">
   <span>Horizon · © 2026 Muhammad Raufan Yusup</span>
-  <span class="links"><a href="privacy.html">Privacy</a><a href="https://muhraufan.com">muhraufan.com</a></span>
+  <span class="links"><a href="index.html">Home</a><a href="mailto:hello@muhraufan.com">hello@muhraufan.com</a><a href="https://muhraufan.com">muhraufan.com</a></span>
 </footer>
-<!-- Cloudflare Web Analytics: counts visits, with no cookies. The app itself has no analytics. -->
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9be67d84eddb4118a91da11cb8d11620"}'></script>
+<script>
+// Cloudflare Web Analytics: counts visits, with no cookies, on the real site only. The app itself has no analytics.
+if (location.hostname === 'horizon.muhraufan.com') {
+  const s = document.createElement('script');
+  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.dataset.cfBeacon = JSON.stringify({ token: '9be67d84eddb4118a91da11cb8d11620' });
+  document.head.append(s);
+}
+</script>
 </body>
 </html>
