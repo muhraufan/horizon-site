@@ -580,7 +580,7 @@ $$('.chapter').forEach((el) => io.observe(el));
       const result = await response.json();
       if (!result.ok) throw new Error(result.error);
       $('.field', form).hidden = true;
-      say(`Thanks. I’ll email ${email} once, when Horizon is on Google Play.`, 'done');
+      say(`Thanks. I’ll email ${email} when Horizon is on Google Play, and perhaps once before that, to invite you to test it.`, 'done');
     } catch {
       button.disabled = false; button.textContent = label;
       say('That didn’t send. Check your connection and try again.', 'error');
