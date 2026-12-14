@@ -24,31 +24,36 @@
 
   <h2>The short version</h2>
   <ul>
-    <li>Your prayer times are calculated on your iPhone.</li>
-    <li>Your settings stay on your iPhone.</li>
-    <li>Two things go to Apple, and only to Apple: your location, to name your city and to get the weather. Neither is linked to you by Horizon.</li>
+    <li>Your prayer times are calculated on your phone.</li>
+    <li>Your settings stay on your phone.</li>
+    <li>On iPhone, two things go to Apple, and only to Apple: your location, to name your city and to get the weather.</li>
+    <li>On Android, your city’s name comes from your phone’s location service, which is Google’s on most phones. The weather comes through Horizon’s own server, which asks for your place rounded to about 10 km and keeps nothing.</li>
+    <li>None of this is linked to you by Horizon.</li>
     <li>Nothing comes to me unless you send me feedback, and then only what the feedback page shows you.</li>
     <li>If you join the Android waitlist on this website, Horizon’s server keeps your email address until the one email at launch is sent. Then the list is deleted.</li>
-    <li>If you give someone a year of Pro, Horizon’s gift server keeps the purchase’s transaction ID beside the code it gave you, and nothing about either of you.</li>
+    <li>If you give someone a year of Pro on iPhone, Horizon’s gift server keeps the purchase’s transaction ID beside the code it gave you, and nothing about either of you.</li>
   </ul>
 
   <h2>Location</h2>
-  <p>With <b>Automatic</b> location on, Horizon uses your iPhone’s location to work out prayer times and the Qibla. That happens on your iPhone. To show your city’s name, Horizon asks Apple’s location service, which receives your coordinates. Apple handles them under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
-  <p>You can choose a city yourself instead. Then Horizon never asks for your location at all, and nothing about where you are leaves your iPhone except for the weather, below.</p>
+  <p>With <b>Automatic</b> location on, Horizon uses your phone’s location to work out prayer times and the Qibla. That happens on your phone. On Android, Horizon asks only for your approximate location, never your precise one.</p>
+  <p>To show your city’s name, Horizon asks your phone’s location service, which receives your coordinates. On iPhone that’s Apple’s, under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. On Android it’s the one your phone comes with, which on most phones is Google’s, under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+  <p>You can choose a city yourself instead. Then Horizon never asks for your location at all, and nothing about where you are leaves your phone except for the weather, below.</p>
 
   <h2>Weather</h2>
-  <p>Horizon gets the forecast from <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>, so Apple receives the location of your chosen place when the weather is fetched. Horizon keeps the forecast on your iPhone for up to three days, so the sky works offline.</p>
+  <p>On iPhone, Horizon gets the forecast from <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>, so Apple receives the location of your chosen place when the weather is fetched.</p>
+  <p>On Android, Horizon asks its own server at horizon.muhraufan.com, which runs on Cloudflare. Your phone rounds the place to about 10 km before sending it. The server asks Apple Weather for that square with Horizon’s own key, so Apple sees only the square, never which phone asked. It keeps the answer for half an hour for anyone else in the same square, and keeps nothing about who asked. Cloudflare handles the requests under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>. Your phone also fetches Apple Weather’s logo from Apple once, with no place in it, to show beside the forecast.</p>
+  <p>On both, Horizon keeps the forecast on your phone for up to three days, so the sky works offline.</p>
 
-  <h2>What’s stored on your iPhone</h2>
-  <p>Your settings (place, calculation method, offsets, reminders and units), the saved forecast, and a note of whether you have Horizon Pro. They’re shared only with Horizon’s own widgets, on the same iPhone. Deleting Horizon deletes them. If you back up your iPhone, they’re part of that backup, as with any app.</p>
+  <h2>What’s stored on your phone</h2>
+  <p>Your settings (place, calculation method, offsets, reminders and units), your favourite duas, the saved forecast, and a note of whether you have Horizon Pro. They’re shared only with Horizon’s own widgets, on the same phone. Deleting Horizon deletes them. If you back up your phone, they’re part of that backup, as with any app. On Android, that includes Android’s own backup to your Google account.</p>
 
-  <h2>Reminders, widgets and the Live Activity</h2>
-  <p>Reminders are scheduled on your iPhone. Widgets and the Live Activity are drawn on your iPhone from the same settings. None of them use a server.</p>
+  <h2>Reminders, widgets and the countdown</h2>
+  <p>Reminders are scheduled on your phone. Widgets, the Live Activity on iPhone and the next prayer countdown on Android are drawn on your phone from the same settings. None of them use a server.</p>
 
   <h2>Purchases</h2>
-  <p>Horizon Pro is bought through the App Store. Apple handles the payment, and Horizon never sees your payment details. Horizon checks your purchase with Apple on your iPhone. Family Sharing works the same way.</p>
+  <p>Horizon Pro is bought through the App Store on iPhone and Google Play on Android. Apple or Google handles the payment, and Horizon never sees your payment details. Horizon checks your purchase with them on your phone, with no server of its own. On iPhone, Family Sharing works the same way.</p>
 
-  <h2 id="gifts">If you give a year of Pro</h2>
+  <h2 id="gifts">If you give a year of Pro on iPhone</h2>
   <p>When you buy a gift, Horizon sends Apple’s signed record of the purchase to Horizon’s gift server at horizon.muhraufan.com, which runs on Cloudflare. The server checks Apple’s signature and hands back one gift code from a batch made in App Store Connect, with a short link to it.</p>
   <p>The server keeps only the purchase’s transaction ID, the code and link it gave out, and when. That stops one purchase being used for two codes. It doesn’t receive your name, the recipient’s name, your message or your Apple Account. Those stay on your iPhone, on the card you send. Cloudflare handles the requests under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>.</p>
   <p>Whoever redeems the code does it with Apple, in the App Store or in Horizon, so the server never learns who received it.</p>
@@ -87,7 +92,7 @@
   <p>horizon.muhraufan.com counts visits with Cloudflare Web Analytics, so I can see how many people come and which pages they read. It uses no cookies, and it can’t tell who you are or follow you to other sites. Cloudflare handles it under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>. This is only the website: the app itself has no analytics.</p>
 
   <h2>Children</h2>
-  <p>Horizon collects nothing from anyone, including children.</p>
+  <p>Horizon doesn’t ask anyone’s age, and the app collects nothing about anyone on its own, children included. The only thing that reaches me is feedback someone chooses to send, as above.</p>
 
   <h2>Changes</h2>
   <p>If this ever changes, this page will change first, with a new date at the top. Horizon will never start collecting anything without saying so here.</p>
