@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6830726379">
 <title>Horizon: prayer times in the sky you’re under</title>
-<meta name="description" content="Horizon is a prayer times app for iPhone, drawn on the live sky above you with your real weather. Free, with no ads and no account.">
+<meta name="description" content="Horizon is a prayer times app for iPhone and Android, drawn on the live sky above you with your real weather. Free, with no ads and no account.">
 <link rel="canonical" href="https://horizon.muhraufan.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://horizon.muhraufan.com/">
@@ -18,6 +18,7 @@
 <link rel="preload" href="fonts/jakarta-light.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/jakarta-medium.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<script>if (/Android/i.test(navigator.userAgent)) document.documentElement.dataset.os = 'android';</script>
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
@@ -32,7 +33,7 @@
       <button type="button" id="seg-held" aria-pressed="false"><span id="held-label">Today</span></button>
     </span>
   </div>
-  <a class="get" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379">Get the app</a>
+  <a class="get" href="#download">Get the app</a>
   <div class="cities glass" id="cities" role="listbox" aria-label="Cities" hidden></div>
 </header>
 
@@ -48,9 +49,9 @@
       <h1 class="lede"><b>Horizon</b> is a prayer times app that lives in <b>the sky you’re under.</b> The real sky for your place and hour, with the real weather, and the next prayer on it.</h1>
       <div class="actions">
         <a class="store" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="120" height="40"></a>
-        <a class="button glass" href="#android" data-waitlist>Join the Android waitlist</a>
+        <a class="store play" href="https://play.google.com/store/apps/details?id=com.muhammadraufan.prayer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a>
       </div>
-      <p class="fine">Free for iPhone with iOS 18 or later. No account, no ads.</p>
+      <p class="fine">Free for iPhone with iOS 18 or later, and for Android 10 or later. No account, no ads.</p>
     </div>
     <div class="next" id="next-row"><span class="next-name"><i class="dot"></i><span id="next-name">Maghrib 16:28</span></span><span class="next-left" id="next-left">in 2h 08m</span></div>
     <div class="arc-band" id="arc-band">
@@ -100,7 +101,7 @@
       <div class="words">
         <p class="eyebrow"><i class="tick"></i><span data-time="3">Asr · 14:10</span></p>
         <h2>Hold for the whole day.</h2>
-        <p>Hold the next prayer and all six moments open above your thumb. Slide through them and the sky goes there with you. Swipe the sky for tomorrow, or hold the date to look ten days ahead.</p>
+        <p>Hold the next prayer and all six moments open above your thumb. Slide through them and the sky goes there with you. Swipe the sky for tomorrow and the days beyond.</p>
       </div>
       <figure class="visual">
         <div class="rows glass" id="rows" role="listbox" aria-label="Today’s six moments. Choose one to see its sky."></div>
@@ -111,7 +112,7 @@
       <div class="words">
         <p class="eyebrow"><i class="tick"></i><span data-time="4">Maghrib · 16:28</span></p>
         <h2>The next prayer, at a glance.</h2>
-        <p>Widgets for your Home Screen, free for everyone. With Pro, the Lock Screen and a Live Activity that fills toward the next prayer like an hourglass, drawn over the sky as it will be at that prayer. Most days you won’t need to open the app.</p>
+        <p>Widgets for your Home Screen, free for everyone. With Pro on iPhone, the Lock Screen and a Live Activity that fills toward the next prayer like an hourglass, drawn over the sky as it will be at that prayer. Most days you won’t need to open the app.</p>
       </div>
       <figure class="visual phone-stage">
         <div class="phone" aria-hidden="true">
@@ -173,28 +174,28 @@
       <p class="lede"><b>Ready for Ramadan.</b> All of this is in the app now.</p>
       <div class="grid">
         <div class="item"><span class="icon" data-icon="MoonStars"></span><h3>Ramadan</h3><p>Iftar and suhoor countdowns, imsak, and a Ramadan sky after Maghrib.</p></div>
-        <div class="item"><span class="icon" data-icon="AlarmClock"></span><h3>A suhoor alarm</h3><p>Rings before imsak. On iOS 26 and later, even on silent.</p></div>
+        <div class="item"><span class="icon" data-icon="AlarmClock"></span><h3>A suhoor alarm</h3><p>Rings before imsak. On Android, and on iOS 26 and later, it can ring even on silent.</p></div>
         <div class="item"><span class="icon" data-icon="HandStars"></span><h3>Duas for the moment</h3><p>The dua for this moment under the time, with its source, and a page with them all.</p></div>
-        <div class="item"><span class="icon" data-icon="PaperPlane"></span><h3>Ramadan letters</h3><p>Write over the evening’s sky, fold it into a paper plane and send it. On Eid, an Eid card.</p></div>
-        <div class="item"><span class="icon" data-icon="Share"></span><h3>Share your sky</h3><p>Today’s sky or an iftar card, to send to family.</p></div>
+        <div class="item"><span class="icon" data-icon="PaperPlane"></span><h3>Ramadan letters <span class="on">iPhone</span></h3><p>Write over the evening’s sky, fold it into a paper plane and send it. On Eid, an Eid card.</p></div>
+        <div class="item"><span class="icon" data-icon="Share"></span><h3>Share your sky <span class="on">iPhone</span></h3><p>Today’s sky or an iftar card, to send to family.</p></div>
         <div class="item"><span class="icon" data-icon="MapPoint"></span><h3>Mosques nearby</h3><p>The mosques around you, in the map app you use.</p></div>
-        <div class="item"><span class="icon" data-icon="Gift"></span><h3>Gift Pro</h3><p>Give someone you love a year of Pro. It never renews, so they’re never charged.</p></div>
-        <div class="item"><span class="icon" data-icon="Fog"></span><h3>Fog on the glass</h3><p>On a cold, damp morning the glass fogs up. Wipe it clear with a finger.</p></div>
+        <div class="item"><span class="icon" data-icon="Gift"></span><h3>Gift Pro <span class="on">iPhone</span></h3><p>Give someone you love a year of Pro. It never renews, so they’re never charged.</p></div>
+        <div class="item"><span class="icon" data-icon="Fog"></span><h3>Fog on the glass <span class="on">iPhone</span></h3><p>On a cold, damp morning the glass fogs up. Wipe it clear with a finger.</p></div>
       </div>
     </section>
 
     <section class="block" id="details">
       <p class="lede"><b>And the details nobody asked for.</b></p>
       <div class="grid">
-        <div class="item"><span class="icon" data-icon="Routing"></span><h3>Travel</h3><p>Which prayers are 2 rak’ahs on a journey, and when they may be combined, by your school, with its sources.</p></div>
-        <div class="item"><span class="icon" data-icon="Airplane"></span><h3>Prayer on a flight</h3><p>Which prayers fit on the ground, and the ones that come in the air, at the time the sun gives where the plane is.</p></div>
+        <div class="item"><span class="icon" data-icon="Routing"></span><h3>Travel <span class="on">iPhone</span></h3><p>Which prayers are 2 rak’ahs on a journey, and when they may be combined, by your school, with its sources.</p></div>
+        <div class="item"><span class="icon" data-icon="Airplane"></span><h3>Prayer on a flight <span class="on">iPhone</span></h3><p>Which prayers fit on the ground, and the ones that come in the air, at the time the sun gives where the plane is.</p></div>
         <div class="item"><span class="icon" data-icon="Temperature"></span><h3>The weather, hour by hour</h3><p>The next 24 hours with each prayer at its time, then feels like, wind, UV, humidity and rain.</p></div>
         <div class="item"><span class="icon" data-icon="Compass"></span><h3>Qibla on the sky</h3><p>A beam toward Makkah. Face it and the sky itself warms, with one soft tap.</p></div>
         <div class="item"><span class="icon" data-icon="Calendar"></span><h3>A calendar that follows the moon</h3><p>Hijri dates under every day. Ramadan is a ribbon of light, and the Eids bloom.</p></div>
         <div class="item"><span class="icon" data-icon="Moon"></span><h3>The real moon</h3><p>Below the horizon the sun turns into tonight’s moon, in its real phase.</p></div>
         <div class="item"><span class="icon" data-icon="ClockCircle"></span><h3>Your mosque’s minutes</h3><p>Nudge any prayer by a few minutes to match the timetable on your mosque’s wall.</p></div>
         <div class="item"><span class="icon" data-icon="Bell"></span><h3>A struck chime</h3><p>Reminders with a soft struck bell, made for Horizon, for an office or a sleeping house.</p></div>
-        <div class="item"><span class="icon" data-icon="Globe"></span><h3>Three languages</h3><p>English, Bahasa Indonesia and Bahasa Melayu, with the duas and the 99 Names.</p></div>
+        <div class="item"><span class="icon" data-icon="Globe"></span><h3>Five languages</h3><p>English, Bahasa Indonesia and Bahasa Melayu, with the duas and the 99 Names. On iPhone, also Türkçe and <span lang="ja" class="nowrap">日本語</span>.</p></div>
         <div class="item"><span class="icon" data-icon="Sun"></span><h3>Hanafi or Standard Asr</h3><p>And the high-latitude rules for long summer days in the north.</p></div>
         <div class="item"><span class="icon" data-icon="Widget"></span><h3>Sounds like a watch</h3><p>Scrolling through days gives a tiny, dry click, like the crown of a fine watch.</p></div>
         <div class="item"><span class="icon" data-icon="Cloud"></span><h3>Works offline</h3><p>Times need no connection. The forecast is kept for three days.</p></div>
@@ -211,35 +212,34 @@
             <li>Reminders, the Qibla and the Hijri calendar</li>
             <li>Iftar, suhoor, imsak and the suhoor alarm</li>
             <li>The live sky with today’s weather</li>
-            <li>Home Screen widgets, duas, the 99 Names and share cards</li>
+            <li>Home Screen widgets, duas and the 99 Names, and share cards on iPhone</li>
           </ul>
         </div>
         <div class="plan pro">
           <p class="plan-name"><span class="pro-tag">Pro</span></p>
           <ul>
-            <li>Lock Screen widgets and the Live Activity</li>
-            <li>The 10-day forecast, and other days’ skies</li>
-            <li>A heads-up before each prayer, and more chimes</li>
-            <li>The Founding icon, for a first Pro purchase before 12 November 2027</li>
+            <li>The 10-day forecast, with each day’s weather in its sky</li>
+            <li>A heads-up before each prayer</li>
+            <li>On iPhone, Lock Screen widgets, the Live Activity and more chimes</li>
+            <li>On Android, the next prayer counting down in your notifications, and Do Not Disturb at each prayer</li>
+            <li>On iPhone, the Founding icon, for a first Pro purchase before 12 November 2027</li>
           </ul>
-          <p class="price">$3.99 a month or $19.99 a year, each with a week free, or $59.99 once. Family Sharing is included. Prices vary by country.</p>
+          <p class="price">$3.99 a month or $19.99 a year, each with a week free, or $59.99 once. Prices vary by country. Family Sharing is included on iPhone. Pro on iPhone and Pro on Android are bought separately.</p>
         </div>
       </div>
       <div class="numbers">
         <div class="number"><p class="big">0</p><p><b>accounts to make.</b> Open it and it works.</p></div>
         <div class="number"><p class="big">0</p><p><b>ads, trackers or analytics in the app.</b> Pro pays for Horizon instead.</p></div>
-        <div class="number"><p class="big">5</p><p><b>daily prayers, and sunrise,</b> worked out on your iPhone, offline.</p></div>
+        <div class="number"><p class="big">5</p><p><b>daily prayers, and sunrise,</b> worked out on your phone, offline.</p></div>
       </div>
-      <p class="fine center">Your location goes to Apple only to name your city and fetch the weather. Choose a city yourself and Horizon never asks where you are. <a href="privacy.html">Read the privacy policy</a>.</p>
+      <p class="fine center">Your times are worked out on your phone. Your location leaves it to name your city and fetch the weather. Choose a city yourself and Horizon never asks where you are. <a href="privacy.html">Read the privacy policy</a>.</p>
     </section>
 
     <section class="block" id="coming">
       <p class="lede"><b>Coming next.</b> Planned, not promised.</p>
-      <div class="grid four">
+      <div class="grid two">
         <div class="item"><span class="icon" data-icon="BookOpen"></span><h3>Learn to pray</h3><p>Wudu and each prayer, step by step, at your own pace.</p></div>
-        <div class="item"><span class="icon" data-icon="Globe"></span><h3>Turkish and Japanese</h3><p>Horizon in Türkçe and in <span lang="ja" class="nowrap">日本語</span>.</p></div>
         <div class="item"><span class="icon" data-icon="Laptop"></span><h3>Horizon for Mac</h3><p>The next prayer in a small dock on your Mac.</p></div>
-        <div class="item"><span class="icon" data-icon="Mobile"></span><h3>Android</h3><p>The same sky, on Android phones. <a href="#android" data-waitlist>Join the waitlist</a>.</p></div>
       </div>
     </section>
 
@@ -248,29 +248,19 @@
     </section>
 
     <section class="block narrow faq" id="faq">
-      <details><summary>Is it free?</summary><p>Yes. Prayer times, reminders, the Qibla, the calendar, the live sky with today’s weather and the Home Screen widgets are free, and always will be. Horizon Pro adds the Lock Screen widgets, the Live Activity, the forecast for the days ahead and a heads-up before each prayer.</p></details>
-      <details><summary>Why is there a Pro at all?</summary><p>So Horizon can stay independent and ad-free. Pro pays for the weather data, Apple’s developer fees, and the time to keep making it better. Prayer itself never costs anything.</p></details>
-      <details><summary>Which iPhones does it run on?</summary><p>Any iPhone with iOS 18 or later. On iOS 26 it uses Liquid Glass.</p></details>
+      <details><summary>Is it free?</summary><p>Yes. Prayer times, reminders, the Qibla, the calendar, the live sky with today’s weather and the Home Screen widgets are free, and always will be. Horizon Pro adds the forecast for the days ahead and a heads-up before each prayer. On iPhone it also adds the Lock Screen widgets and the Live Activity. On Android it also adds a countdown in your notifications and Do Not Disturb at each prayer.</p></details>
+      <details><summary>Why is there a Pro at all?</summary><p>So Horizon can stay independent and ad-free. Pro pays for the weather data, the app stores’ fees, and the time to keep making it better. Prayer itself never costs anything.</p></details>
+      <details><summary>Which phones does it run on?</summary><p>Any iPhone with iOS 18 or later, and phones with Android 10 or later. On iOS 26 it uses Liquid Glass.</p></details>
       <details><summary>Which calculation methods does it support?</summary><p>Muslim World League, ISNA, the Moonsighting Committee, Umm al-Qura, Egyptian, Karachi, Dubai, Qatar, Kuwait, Kemenag, JAKIM, MUIS, Diyanet, Tehran and more, with Standard or Hanafi Asr and per-prayer offsets.</p></details>
-      <details><summary>Are the times on this page real?</summary><p>Yes. Horizon’s own engine worked them out for the city at the top, with the method the app would choose there. The city is a guess from your time zone, and you can choose another. In the app, the times are for exactly where you are.</p></details>
-      <details><summary>Why does it ask for my location?</summary><p>To work out your prayer times and the Qibla on your iPhone. It also goes to Apple to name your city and fetch the weather. You can choose a city instead and never be asked.</p></details>
-      <details><summary>What does it know about me?</summary><p>Only your settings, kept on your iPhone. There’s no account. Nothing reaches me unless you send feedback, and then only your note, your city and your method, so I can check your times. Apple receives your location to name your city and get the weather. <a href="privacy.html">The privacy policy</a> has every detail.</p></details>
+      <details><summary>Are the times on this page real?</summary><p>Yes. Horizon’s own engine worked them out for the city at the top, with the method the app would choose there. The city is a guess from your time zone, and you can choose another. In the app, the times are for where you are.</p></details>
+      <details><summary>Why does it ask for my location?</summary><p>To work out your prayer times and the Qibla on your phone. It’s also used to name your city and fetch the weather. You can choose a city instead and never be asked.</p></details>
+      <details><summary>What does it know about me?</summary><p>Only your settings, kept on your phone. There’s no account. Nothing reaches me unless you send feedback, and then only your note, your city and your method, so I can check your times. On iPhone, Apple receives your location to name your city and get the weather. On Android, your phone’s location service names your city, and Horizon’s server gets the weather for a place rounded to about 10 km. <a href="privacy.html">The privacy policy</a> has every detail.</p></details>
     </section>
 
     <section class="block narrow ending" id="download">
       <p class="lede"><b>The sky you pray under.</b></p>
-      <div class="actions"><a class="store" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="120" height="40"></a></div>
-      <p class="fine">Free on the App Store. iPhone with iOS 18 or later.</p>
-      <form class="waitlist" id="android" novalidate>
-        <p><b>On Android?</b> Horizon is coming. I’ll email you when it’s on Google Play.</p>
-        <div class="field">
-          <label class="hidden" for="android-email">Email address</label>
-          <input id="android-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required>
-          <input class="hidden" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="button" type="submit">Email me at launch</button>
-        </div>
-        <p class="fine" id="android-note" aria-live="polite">Used only for the launch email, and perhaps one invitation to test Horizon before it. Deleted after the launch. <a href="privacy.html#android">Privacy</a></p>
-      </form>
+      <div class="actions"><a class="store" href="https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="120" height="40"></a><a class="store play" href="https://play.google.com/store/apps/details?id=com.muhammadraufan.prayer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a></div>
+      <p class="fine">Free on the App Store and Google Play. For iPhone with iOS 18 or later, and Android 10 or later.</p>
     </section>
 
     <footer class="foot">

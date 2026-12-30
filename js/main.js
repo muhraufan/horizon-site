@@ -558,35 +558,13 @@ rows.addEventListener('click', (e) => { const b = e.target.closest('.row'); if (
 const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.25 });
 $$('.chapter').forEach((el) => io.observe(el));
 
-// ——— The Android waitlist: one address to Horizon's server, for one email when Horizon is on Google Play ———
+// ——— "Get the app": a phone goes to its own store, a computer to the two badges ———
 
-(() => {
-  const form = $('#android'), note = $('#android-note');
-  const input = form.elements.email, button = form.querySelector('button');
-  const endpoint = location.hostname === 'horizon.muhraufan.com' ? '/waitlist' : 'https://horizon.muhraufan.com/waitlist';
-  const usual = note.innerHTML, label = button.textContent;
-  const say = (text, s) => { note.textContent = text; form.dataset.state = s || ''; };
-  $$('[data-waitlist]').forEach((link) => link.addEventListener('click', () => setTimeout(() => { if (!$('.field', form).hidden) input.focus({ preventScroll: true }); }, 600)));
-  input.addEventListener('input', () => { if (form.dataset.state === 'error') { note.innerHTML = usual; form.dataset.state = ''; } });
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const email = input.value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('Enter an email address, like name@example.com.', 'error'); input.focus(); return; }
-    button.disabled = true; button.textContent = 'Sending…';
-    try {
-      const response = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, website: form.elements.website.value, language: navigator.language, source: new URLSearchParams(location.search).get('ref') || 'site' }) });
-      if (response.status === 429) { button.disabled = false; button.textContent = label; say('Too many tries from this connection. Try again in an hour.', 'error'); return; }
-      const result = await response.json();
-      if (!result.ok) throw new Error(result.error);
-      $('.field', form).hidden = true;
-      say(`Thanks. I’ll email ${email} when Horizon is on Google Play, and perhaps once before that, to invite you to test it.`, 'done');
-    } catch {
-      button.disabled = false; button.textContent = label;
-      say('That didn’t send. Check your connection and try again.', 'error');
-    }
-  });
-})();
+{
+  const ua = navigator.userAgent;
+  if (/Android/i.test(ua)) $('.get').href = 'https://play.google.com/store/apps/details?id=com.muhammadraufan.prayer';
+  else if (/iPhone|iPad|iPod/.test(ua)) $('.get').href = 'https://apps.apple.com/app/horizon-prayer-times-qibla/id6830726379';
+}
 
 // ——— Visits: Cloudflare Web Analytics, with no cookies, on the real site only. The app itself has none. ———
 
