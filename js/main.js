@@ -295,8 +295,13 @@ function gradientFrom(stops, from = 0, to = 1) {
 
 // ——— The frame ———
 
-let lastFrame = performance.now(), lastFallback = 0, ready = false;
+let lastFrame = performance.now(), lastFallback = 0, ready = false, nextFrame = 0;
+/** One frame waiting at a time. The browser keeps a hidden tab's frame, so coming back must not add another. */
+function draw() {
+  if (!nextFrame && state.city) nextFrame = requestAnimationFrame(frame);
+}
 function frame(t) {
+  nextFrame = 0;
   const dt = Math.min((t - lastFrame) / 1000, 0.05);
   lastFrame = t;
   const c = state.city;
@@ -337,9 +342,9 @@ function frame(t) {
   if (scrollY < innerHeight * 1.2) drawHero();
   updatePill(target);
   if (!ready) { ready = true; document.body.classList.add('ready'); }
-  if (!document.hidden) requestAnimationFrame(frame);
+  if (!document.hidden) draw();
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { lastFrame = performance.now(); requestAnimationFrame(frame); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { lastFrame = performance.now(); draw(); } });
 
 /** The pill says which moment the sky shows: Live at the top, the chapter's time further down. */
 let pillKey = '';
@@ -583,7 +588,7 @@ if (location.hostname === 'horizon.muhraufan.com') {
   layoutAnchors();
   addEventListener('resize', layoutAnchors);
   new ResizeObserver(layoutAnchors).observe(document.body);
-  requestAnimationFrame(frame);
+  draw();
   const tick = () => { drawSeason(); requestAnimationFrame(tick); };
   requestAnimationFrame(tick);
 })();
